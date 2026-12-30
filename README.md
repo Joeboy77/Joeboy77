@@ -10,7 +10,7 @@
 
 
 # 💫 I am Joseph Acheampong
-## A COmputer Scientist from Ghana.
+## A Computer Scientist from Ghana.
 
 
 
